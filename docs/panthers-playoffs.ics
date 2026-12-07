@@ -290,12 +290,12 @@ TRANSP:TRANSPARENT
 URL:https://www.nfl.com/games/panthers-at-buccaneers-2026-reg-12
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Carolina Panthers @ Minnesota Vikings
+SUMMARY:Carolina Panthers 17 @ Minnesota Vikings 30
 DTSTART:20261206T212500Z
 DTEND:20261207T004000Z
-DTSTAMP:20261124T014500Z
+DTSTAMP:20261206T215814Z
 UID:e0e68ac26a79319362ed288713fff19f@nfl-calendar.local
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:NFL,Football,Week 13
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 13\n\nCarolina Panthers @ Minnesota Vikings\n\n
@@ -309,7 +309,7 @@ DESCRIPTION:NFL 2026 · Week 13\n\nCarolina Panthers @ Minnesota Vikings\n\n
   are for the US\; eligible subscriptions and geographic restrictions apply
  .\n\nVenue\nU.S. Bank Stadium\nMinneapolis\n\nSchedule source: https://www
  .nfl.com/games/panthers-at-vikings-2026-reg-13
-LAST-MODIFIED:20261124T014500Z
+LAST-MODIFIED:20261206T215814Z
 LOCATION:U.S. Bank Stadium\nMinneapolis
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
