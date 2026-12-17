@@ -371,18 +371,23 @@ BEGIN:VEVENT
 SUMMARY:Carolina Panthers @ Pittsburgh Steelers
 DTSTART:20261227T180000Z
 DTEND:20261227T211500Z
-DTSTAMP:20261215T052246Z
+DTSTAMP:20261217T012823Z
 UID:110a78a3ff98473588e6672f9567fbe2@nfl-calendar.local
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:NFL,Football,Week 16
 CREATED:20260927T005047Z
 DESCRIPTION:NFL 2026 · Week 16\n\nCarolina Panthers @ Pittsburgh Steelers\n
  \nKickoff: Sunday\, December 27\, 2026 at 1:00 PM EST (America/New_York)\n
- Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nRegional b
- roadcast\; local market coverage varies.\n\nVenue\nAcrisure Stadium\nPitts
- burgh\n\nSchedule source: https://www.nfl.com/games/panthers-at-steelers-2
- 026-reg-16
-LAST-MODIFIED:20261215T052246Z
+ Estimated game duration: 3 hours 15 minutes.\n\nWatch\nTV: FOX\nStreaming:
+  FOX One\, NFL+\nFOX One: local FOX coverage and market restrictions apply
+ .\nNFL Sunday Ticket: eligible out-of-market Sunday afternoon viewing\; lo
+ cal and national blackouts apply.\nNFL+: local and primetime live game str
+ eams require a phone or tablet\; market and device restrictions apply.\nRe
+ gional broadcast\; local market coverage varies.\nStreaming listings are f
+ or the US\; eligible subscriptions and geographic restrictions apply.\n\nV
+ enue\nAcrisure Stadium\nPittsburgh\n\nSchedule source: https://www.nfl.com
+ /games/panthers-at-steelers-2026-reg-16
+LAST-MODIFIED:20261217T012823Z
 LOCATION:Acrisure Stadium\nPittsburgh
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
